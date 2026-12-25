@@ -1,28 +1,127 @@
 # Banners of the Caliphate
 
-A mod for **Medieval II: Total War** that adds two playable factions, new cities in the Middle East and North Africa, and new units to the grand campaign. It runs on the original Steam game; no other mods are needed.
+A mod for **Medieval II: Total War** that adds two playable factions, 15 new cities and castles, and 12 unique units to the grand campaign. It runs on the original Steam game; no other mods are needed.
 
-## What's new
+![The faction menu with the new Hafsid and Abbasid shields](docs/images/faction-shields.jpg)
 
-**Factions**
-- **The Abbasid Caliphate**, ruling from Baghdad
-- **The Hafsids**, ruling from Tunis
+**Contents:** [Factions](#new-factions) · [Cities and castles](#new-cities-and-castles) · [Units](#new-units) · [Other changes](#other-changes) · [Install](#install) · [Status](#status)
 
-**New cities and castles**
-Tangier, Fes, Sijilmasa, Oran, Bejaia, Qayrawan, Barqa, Damietta, Aswan, Jaffa, Karak, Raqqa, Kufa, Basra and Medina
+## At a glance
 
-**Unique units**
-
-| Abbasids | Hafsids |
+| | Added or changed |
 |---|---|
-| Caliphal Guard | Hintata Guard |
-| Caliphal Ghulams | Andalusi Crossbowmen |
-| Ayyarun of Baghdad | Banu Sulaym Riders |
-| Daylami Infantry | Kasbah Guard |
-| Khurasani Archers | Sea Ghazis |
-| Hujariyya Lancers | Zenata Horsemen |
+| **Factions** | The Abbasids and the Hafsids, both playable from 1080 |
+| **Map** | 15 new settlements, each with its own province: 8 cities and 7 castles |
+| **Units** | 12 unique units, six for each new faction |
+| **Reworked units** | The Moors' Christian Guards are now the Umayyad Guards, shared with the Hafsids |
+| **Everything else** | The original factions, map area and campaign length stay the same |
 
-The Christian Guard units of the Moors are now the **Umayyad Guards**, shared with the Hafsids.
+## New factions
+
+### The Abbasids
+
+> The black banners of the House of Abbas once flew from the Atlas to the Indus. Now the Caliph in Baghdad holds the spiritual authority of the Sunni world, while Turkish sultans hold most of its lands.
+
+| | |
+|---|---|
+| **Leader and heir** | Caliph al-Muqtadi and al-Mustazhir |
+| **Starting settlements** | Baghdad (capital), Basra, Kufa |
+| **Strengths** | Strong cavalry, from Turkic horse archers to heavy ghulams, backed by fire-throwing naffatun |
+| **Weaknesses** | Exposed on open plains; lacks heavy infantry in the late period |
+| **Long campaign** | Hold 45 regions, including Jerusalem, Cairo and Medina |
+| **Short campaign** | Hold 15 regions, including Baghdad and Mosul, and outlive Egypt |
+
+![Baghdad, the Abbasid capital, at the start of the campaign](docs/images/baghdad.jpg)
+
+### The Hafsids
+
+> From the Masmuda Berbers of the High Atlas came the house of Abu Hafs, companions of the Almohad cause and governors of Ifriqiya, who made Tunis the seat of a kingdom of their own.
+
+| | |
+|---|---|
+| **Leader and heir** | Sultan Abd al-Wahid and Abu Zakariya |
+| **Starting settlements** | Tunis (capital), Qayrawan, Bejaia |
+| **Strengths** | Versatile Berber spearmen, crossbow militia, camel troops and the armoured Umayyad Guards |
+| **Weaknesses** | Lacks lancers; starts with powerful neighbours on both sides of the sea |
+| **Long campaign** | Hold 45 regions, including Granada, Palermo and Cairo |
+| **Short campaign** | Hold 15 regions, including Tunis and Tripoli, and outlive Sicily |
+
+![Tunis, the Hafsid capital, at the start of the campaign](docs/images/tunis.jpg)
+
+The Hafsids came to power in the 13th century, so their place in a campaign that starts in 1080 is a deliberate "what if".
+
+## New cities and castles
+
+![Map of the new settlements and who holds them at the start](docs/images/map-new-settlements.png)
+
+*Map drawn from the mod's campaign data. Baghdad and Tunis are in the original game.*
+
+| Settlement | Region | Type | Starting size | Held at the start by |
+|---|---|---|---|---|
+| **Tangier** | Morocco | Castle | Town | Rebels |
+| **Fes** | Morocco | City | Large town | Moors |
+| **Sijilmasa** | Morocco | City | Town | Rebels |
+| **Oran** | Algeria | City | Town | Rebels |
+| **Bejaia** | Algeria | Castle | Town | Hafsids |
+| **Qayrawan** | Tunisia | City | Large town | Hafsids |
+| **Barqa** | Libya | Castle | Village | Rebels |
+| **Damietta** | Egypt | City | Town | Egypt |
+| **Aswan** | Egypt | Castle | Town | Rebels |
+| **Jaffa** | The Levant | City | Town | Rebels |
+| **Karak** | The Levant | Castle | Large town | Rebels |
+| **Raqqa** | Syria | Castle | Town | Rebels |
+| **Kufa** | Iraq | Castle | Town | Abbasids |
+| **Basra** | Iraq | City | Large town | Abbasids |
+| **Medina** | Arabia | City | Town | Rebels |
+
+"Region" is the modern area. "Starting size" is the game's settlement level.
+
+![Basra, one of the new cities](docs/images/basra.jpg)
+
+## New units
+
+For missile units, attack is shown as **missile / melee**. Defence is the total of armour, skill and shield. Upkeep is per turn, in florins.
+
+### Abbasid units
+
+![The six Abbasid units](docs/images/units-abbasids.png)
+
+| Unit | Role | Attack | Defence | Cost | Upkeep | Recruited from |
+|---|---|---|---|---|---|---|
+| **Caliphal Guard** | Elite sword infantry in lamellar and black robes | 15 | 19 | 710 | 200 | City and castle barracks |
+| **Caliphal Ghulams** | Armoured horse archers with maces | 9 / 10 | 15 | 980 | 240 | Stables |
+| **Ayyarun of Baghdad** | Javelin-throwing city fighters; free upkeep in cities | 6 / 9 | 11 | 360 | 110 | City barracks |
+| **Daylami Infantry** | Mailed spearmen who hold the line | 10 | 17 | 600 | 175 | Castle barracks |
+| **Khurasani Archers** | Long-range archers who can also fight hand to hand | 9 / 10 | 17 | 680 | 165 | Archery ranges |
+| **Hujariyya Lancers** | The Caliph's heaviest cavalry: lances, then maces | 14 | 18 | 1150 | 280 | Top-level stables |
+
+### Hafsid units
+
+![The six Hafsid units](docs/images/units-hafsids.png)
+
+| Unit | Role | Attack | Defence | Cost | Upkeep | Recruited from |
+|---|---|---|---|---|---|---|
+| **Hintata Guard** | Loyal highland spearmen, tireless in the desert | 10 | 14 | 640 | 200 | Castle barracks |
+| **Andalusi Crossbowmen** | Veterans with heavy, armour-piercing crossbows | 12 / 9 | 10 | 590 | 160 | City barracks, archery ranges |
+| **Banu Sulaym Riders** | Fast, light lancers; hard to restrain | 9 | 13 | 620 | 190 | Stables |
+| **Kasbah Guard** | Two-handed axemen; vulnerable to arrows | 19 | 13 | 640 | 190 | City and castle barracks |
+| **Sea Ghazis** | Aggressive raiders with sword and shield | 12 | 18 | 470 | 150 | Ports |
+| **Zenata Horsemen** | Javelin cavalry, the model for the Spanish *jinetes* | 9 / 9 | 12 | 610 | 170 | Stables |
+
+![Choosing a Hafsid army for a custom battle](docs/images/hafsid-roster.jpg)
+
+### Umayyad Guards (Moors and Hafsids)
+
+<img src="docs/images/units-umayyad-guards.png" alt="Umayyad Guards, mounted and on foot">
+
+The Moors' **Christian Guard** and **Dismounted Christian Guard** have a new name and a new story: they are Andalusian nobles from old houses that once served the Umayyads of Córdoba. The Hafsids can recruit them too. Their stats are unchanged.
+
+## Other changes
+
+- New shields and symbols for both factions in the menus, on the map and on loading screens
+- New pictures of the Caliphal Guard and Hintata Guard in the faction menu
+- Faction introductions, unit descriptions and victory conditions for both factions
+- Both factions also have their own versions of many existing Muslim units, in their own colours
 
 ## Install
 
