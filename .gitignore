@@ -1,0 +1,7 @@
+# created by the game or copied from the player's own install
+mods/m2tw_extended/saves/
+mods/m2tw_extended/preferences/
+mods/m2tw_extended/data/sounds/
+mods/m2tw_extended/logs/
+*.log.txt
+map.rwm
