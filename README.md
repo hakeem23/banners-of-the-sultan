@@ -1,4 +1,4 @@
-# M2TW Extended
+# Banners of the Caliphate
 
 A mod for **Medieval II: Total War** that adds two playable factions, new cities in the Middle East and North Africa, and new units to the grand campaign. It runs on the original Steam game; no other mods are needed.
 
@@ -27,13 +27,13 @@ The Christian Guard units of the Moors are now the **Umayyad Guards**, shared wi
 ## Install
 
 1. Download this repository (**Code > Download ZIP**) and unzip it.
-2. Copy the `mods` folder and `M2TW Extended.bat` into your Medieval II Total War folder, next to `medieval2.exe`. In Steam: right-click the game > Manage > Browse local files.
-3. With Steam running, start `M2TW Extended.bat`.
+2. Copy the `mods` folder and `Banners of the Caliphate.bat` into your Medieval II Total War folder, next to `medieval2.exe`. In Steam: right-click the game > Manage > Browse local files.
+3. With Steam running, start `Banners of the Caliphate.bat`.
 4. Start a **new** campaign and choose any faction.
 
 On the first run, the launcher copies some unmodified files from your own game into the mod folder. Your original game files are not changed.
 
-To uninstall, delete `mods\m2tw_extended` and `M2TW Extended.bat`.
+To uninstall, delete `mods\banners_of_the_caliphate` and `Banners of the Caliphate.bat`.
 
 ## Status
 

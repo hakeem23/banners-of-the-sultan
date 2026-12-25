@@ -1,7 +1,7 @@
 # created by the game or copied from the player's own install
-mods/m2tw_extended/saves/
-mods/m2tw_extended/preferences/
-mods/m2tw_extended/data/sounds/
-mods/m2tw_extended/logs/
+mods/banners_of_the_caliphate/saves/
+mods/banners_of_the_caliphate/preferences/
+mods/banners_of_the_caliphate/data/sounds/
+mods/banners_of_the_caliphate/logs/
 *.log.txt
 map.rwm
