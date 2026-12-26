@@ -4,7 +4,7 @@ A mod for **Medieval II: Total War** that adds two playable factions, 15 new cit
 
 ![The faction menu with the Abbasids selected](docs/images/faction-menu-abbasids.jpg)
 
-**Contents:** [Factions](#new-factions) · [Cities and castles](#new-cities-and-castles) · [Units](#new-units) · [Other changes](#other-changes) · [Install](#install) · [Status](#status)
+**Contents:** [Factions](#new-factions) · [Cities and castles](#new-cities-and-castles) · [Units](#new-units) · [Buildings](#new-buildings) · [Other changes](#other-changes) · [Install](#install) · [Status](#status)
 
 ## At a glance
 
@@ -13,6 +13,7 @@ A mod for **Medieval II: Total War** that adds two playable factions, 15 new cit
 | **Factions** | The Abbasids and the Hafsids, both playable from 1080 |
 | **Map** | 15 new settlements, each with its own province: 8 cities and 7 castles |
 | **Units** | 12 unique units, six for each new faction |
+| **Buildings** | One unique building for each new faction, with two levels each |
 | **Reworked units** | The Moors' Christian Guards are now the Umayyad Guards, shared with the Hafsids |
 | **Everything else** | The original factions, map area and campaign length stay the same |
 
@@ -113,6 +114,21 @@ For missile units, attack is shown as **missile / melee**. Defence is the total 
 <img src="docs/images/units-umayyad-guards.png" alt="Umayyad Guards, mounted and on foot">
 
 The Moors' **Christian Guard** and **Dismounted Christian Guard** have a new name and a new story: they are Andalusian nobles from old houses that once served the Umayyads of Córdoba. The Hafsids can recruit them too. Their stats are unchanged.
+
+## New buildings
+
+Each new faction has one building that no other faction can build.
+
+![The Nizamiyya and the Corsair Arsenal, both levels](docs/images/buildings.png)
+
+| Building | Faction | Cost | Turns | Needs | What it does |
+|---|---|---|---|---|---|
+| **Nizamiyya Madrasa** | Abbasids | 2400 | 3 | City | +10% public order, +2% conversion to Islam, +100 florins a turn |
+| **Great Nizamiyya** | Abbasids | 4800 | 5 | Large city | +20% public order, +4% conversion to Islam, +250 florins a turn |
+| **Corsair Arsenal** | Hafsids | 1800 | 2 | Large town or castle with a port | More trade; Sea Ghazis and War Galleys with 1 experience |
+| **Grand Corsair Arsenal** | Hafsids | 3600 | 4 | City or fortress with a shipwright | Still more trade; the same units with 2 experience; ships cost 10% less |
+
+The Nizamiyya also trains people. Generals who spend their turns in the city can become better administrators, young nobles of the dynasty are more likely to come of age with those skills, and the city can support more imams, who start with extra piety.
 
 ## Other changes
 

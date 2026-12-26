@@ -11655,6 +11655,7 @@ Trigger sitting_around_academic_free_settlement
           and not SettlementBuildingExists >= library
           and not SettlementBuildingExists >= alchemists_lab
           and not SettlementBuildingExists >= city_hall
+          and not SettlementBuildingExists >= nizamiyya_madrasa
 
     Affects Ignorance  1  Chance  4 
 
@@ -17784,4 +17785,46 @@ Trigger jihads_8
 
     Affects JihadHistory -2  Chance  100 
 
+;------------------------------------------
+Trigger sitting_in_nizamiyya
+    WhenToTest CharacterTurnEnd
 
+    Condition IsGeneral
+          and EndedInSettlement
+          and RemainingMPPercentage = 100
+          and SettlementBuildingExists >= nizamiyya_madrasa
+
+    Affects GoodAdministrator  1  Chance  10 
+    Affects Intelligent  1  Chance  4 
+
+;------------------------------------------
+Trigger sitting_in_great_nizamiyya
+    WhenToTest CharacterTurnEnd
+
+    Condition IsGeneral
+          and EndedInSettlement
+          and RemainingMPPercentage = 100
+          and SettlementBuildingExists = great_nizamiyya
+
+    Affects GoodAdministrator  1  Chance  10 
+    Affects Intelligent  1  Chance  4 
+
+;------------------------------------------
+Trigger birth_with_nizamiyya
+    WhenToTest CharacterComesOfAge
+
+    Condition IsGeneral
+          and FactionType abbasids
+          and FactionBuildingExists >= nizamiyya_madrasa
+
+    Affects GoodAdministrator  1  Chance  25 
+    Affects Intelligent  1  Chance  10 
+
+;------------------------------------------
+Trigger priestinit_nizamiyya
+    WhenToTest AgentCreated
+
+    Condition AgentType = priest
+          and SettlementBuildingExists >= nizamiyya_madrasa
+
+    Affects TheologiansGuildTrained  1  Chance  100 
