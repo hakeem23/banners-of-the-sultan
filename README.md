@@ -108,8 +108,6 @@ For missile units, attack is shown as **missile / melee**. Defence is the total 
 | **Sea Ghazis** | Aggressive raiders with sword and shield | 12 | 18 | 470 | 150 | Ports |
 | **Zenata Horsemen** | Javelin cavalry, the model for the Spanish *jinetes* | 9 / 9 | 12 | 610 | 170 | Stables |
 
-![Choosing a Hafsid army for a custom battle](docs/images/hafsid-roster.jpg)
-
 ### Umayyad Guards (Moors and Hafsids)
 
 <img src="docs/images/units-umayyad-guards.png" alt="Umayyad Guards, mounted and on foot">
