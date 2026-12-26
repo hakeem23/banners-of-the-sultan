@@ -2,7 +2,7 @@
 
 A mod for **Medieval II: Total War** that adds two playable factions, 15 new cities and castles, and 12 unique units to the grand campaign. It runs on the original Steam game; no other mods are needed.
 
-![The faction menu with the new Hafsid and Abbasid shields](docs/images/faction-shields.jpg)
+![The faction menu with the Abbasids selected](docs/images/faction-menu-abbasids.jpg)
 
 **Contents:** [Factions](#new-factions) · [Cities and castles](#new-cities-and-castles) · [Units](#new-units) · [Other changes](#other-changes) · [Install](#install) · [Status](#status)
 
