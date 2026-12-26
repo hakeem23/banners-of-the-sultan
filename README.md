@@ -140,7 +140,8 @@ Tested on the Steam Definitive Edition, English version. This is an early releas
 
 - The unique units may not speak when selected.
 - Unit balance is a first estimate.
-- Battles with the new units, and the late-game Mongol and Timurid invasions, have had little testing.
+- All 12 unique units have been tested in battle, but their balance is still a first estimate.
+- Full-length campaigns, including the late-game Mongol and Timurid invasions, have had little testing.
 
 Bug reports are welcome under **Issues**. Please say which faction you played and what you were doing.
 

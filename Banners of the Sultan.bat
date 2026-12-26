@@ -10,7 +10,6 @@ if not exist "medieval2.exe" (
 rem Fill in the unmodified game files the mod needs from your own copy of the game.
 rem Existing files are never overwritten.
 set "M=mods\banners_of_the_sultan\data"
-robocopy "data\sounds" "%M%\sounds" events.dat events.idx /XC /XN /XO /R:1 /W:1 >nul
 robocopy "data\world\maps\base" "%M%\world\maps\base" /XF map.rwm /XC /XN /XO /R:1 /W:1 >nul
 robocopy "data\world\maps\campaign\imperial_campaign" "%M%\world\maps\campaign\imperial_campaign" /XF *.psd *.rwm /XC /XN /XO /R:1 /W:1 >nul
 if "%~1"=="setup" exit /b 0
