@@ -4122,6 +4122,145 @@ settlement castle
 	}
 }
 
+settlement castle
+{
+	level town
+	region Tangier_Province
+
+	year_founded 0
+	population 1500
+	plan_set default_set
+	faction_creator moors
+	building
+	{
+		type core_castle_building wooden_castle
+	}
+}
+
+settlement
+{
+	level town
+	region Sijilmasa_Province
+
+	year_founded 0
+	population 1500
+	plan_set default_set
+	faction_creator moors
+	building
+	{
+		type core_building wooden_pallisade
+	}
+}
+
+settlement
+{
+	level town
+	region Oran_Province
+
+	year_founded 0
+	population 1800
+	plan_set default_set
+	faction_creator moors
+	building
+	{
+		type core_building wooden_pallisade
+	}
+}
+
+settlement castle
+{
+	level village
+	region Barqa_Province
+
+	year_founded 0
+	population 800
+	plan_set default_set
+	faction_creator egypt
+	building
+	{
+		type core_castle_building motte_and_bailey
+	}
+}
+
+settlement castle
+{
+	level town
+	region Aswan_Province
+
+	year_founded 0
+	population 1300
+	plan_set default_set
+	faction_creator egypt
+	building
+	{
+		type core_castle_building wooden_castle
+	}
+}
+
+settlement
+{
+	level town
+	region Jaffa_Province
+
+	year_founded 0
+	population 1800
+	plan_set default_set
+	faction_creator egypt
+	building
+	{
+		type core_building wooden_pallisade
+	}
+}
+
+settlement castle
+{
+	level large_town
+	region Karak_Province
+
+	year_founded 0
+	population 2200
+	plan_set default_set
+	faction_creator egypt
+	building
+	{
+		type core_castle_building castle
+	}
+}
+
+settlement castle
+{
+	level town
+	region Raqqa_Province
+
+	year_founded 0
+	population 1400
+	plan_set default_set
+	faction_creator turks
+	building
+	{
+		type core_castle_building wooden_castle
+	}
+}
+
+settlement
+{
+	level town
+	region Medina_Province
+
+	year_founded 0
+	population 1600
+	plan_set default_set
+	faction_creator egypt
+	building
+	{
+		type core_building wooden_pallisade
+	}
+	building
+	{
+		type temple_muslim masjid
+	}
+}
+
 character	sub_faction aztecs, Coanacoch, general, male, age 22, x 7, y 75 
 army
 unit		Native Warriors				exp 0 armour 0 weapon_lvl 0
@@ -4603,148 +4742,9 @@ unit		Italian Militia				exp 0 armour 0 weapon_lvl 0
 unit		Italian Spear Militia				exp 1 armour 0 weapon_lvl 0
 unit		Peasant Crossbowmen				exp 0 armour 0 weapon_lvl 0
 
-settlement castle
-{
-	level town
-	region Tangier_Province
-
-	year_founded 0
-	population 1500
-	plan_set default_set
-	faction_creator moors
-	building
-	{
-		type core_castle_building wooden_castle
-	}
-}
-
-settlement
-{
-	level town
-	region Sijilmasa_Province
-
-	year_founded 0
-	population 1500
-	plan_set default_set
-	faction_creator moors
-	building
-	{
-		type core_building wooden_pallisade
-	}
-}
-
-settlement
-{
-	level town
-	region Oran_Province
-
-	year_founded 0
-	population 1800
-	plan_set default_set
-	faction_creator moors
-	building
-	{
-		type core_building wooden_pallisade
-	}
-}
-
-settlement castle
-{
-	level village
-	region Barqa_Province
-
-	year_founded 0
-	population 800
-	plan_set default_set
-	faction_creator egypt
-	building
-	{
-		type core_castle_building motte_and_bailey
-	}
-}
-
-settlement castle
-{
-	level town
-	region Aswan_Province
-
-	year_founded 0
-	population 1300
-	plan_set default_set
-	faction_creator egypt
-	building
-	{
-		type core_castle_building wooden_castle
-	}
-}
-
-settlement
-{
-	level town
-	region Jaffa_Province
-
-	year_founded 0
-	population 1800
-	plan_set default_set
-	faction_creator egypt
-	building
-	{
-		type core_building wooden_pallisade
-	}
-}
-
-settlement castle
-{
-	level large_town
-	region Karak_Province
-
-	year_founded 0
-	population 2200
-	plan_set default_set
-	faction_creator egypt
-	building
-	{
-		type core_castle_building castle
-	}
-}
-
-settlement castle
-{
-	level town
-	region Raqqa_Province
-
-	year_founded 0
-	population 1400
-	plan_set default_set
-	faction_creator turks
-	building
-	{
-		type core_castle_building wooden_castle
-	}
-}
-
-settlement
-{
-	level town
-	region Medina_Province
-
-	year_founded 0
-	population 1600
-	plan_set default_set
-	faction_creator egypt
-	building
-	{
-		type core_building wooden_pallisade
-	}
-	building
-	{
-		type temple_muslim masjid
-	}
-}
-
 character	sub_faction moors, Alarbi, general, male, age 30, x 64, y 66 
 army
-unit		Berber Spearmen				exp 1 armour 0 weapon_lvl 0
+unit		ME Spear Militia				exp 1 armour 0 weapon_lvl 0
 unit		ME Town Militia				exp 0 armour 0 weapon_lvl 0
 unit		Desert Archers				exp 0 armour 0 weapon_lvl 0
 unit		Desert Archers				exp 0 armour 0 weapon_lvl 0
@@ -4791,7 +4791,7 @@ unit		ME Spear Militia				exp 1 armour 0 weapon_lvl 0
 unit		ME Spear Militia				exp 0 armour 0 weapon_lvl 0
 unit		Desert Archers				exp 1 armour 0 weapon_lvl 0
 
-character	sub_faction turks, Khushqadam,, general, male, age 30, x 269, y 75 
+character	sub_faction turks, Atilla, general, male, age 30, x 269, y 75 
 army
 unit		Turkomans				exp 1 armour 0 weapon_lvl 0
 unit		Turkish Javelinmen				exp 0 armour 0 weapon_lvl 0
