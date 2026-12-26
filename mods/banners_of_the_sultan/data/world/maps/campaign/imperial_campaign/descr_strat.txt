@@ -2001,7 +2001,7 @@ relative 	Qasim, 	Saheena,		Zizi,	end
 
 
 faction	turks, balanced smith
-ai_label	default 
+ai_label	sultanate_rival
 denari	8000
 denari_kings_purse	2000
 settlement
@@ -2148,7 +2148,7 @@ relative 	Jalal ad-Dawlah, 	Islah,		Mustafa ad-Dawlah,	Tutush ad-Dawlah,	Nefise 
 
 
 faction	egypt, balanced smith
-ai_label	default 
+ai_label	sultanate_rival
 denari	8000
 denari_kings_purse	1500
 settlement
@@ -2438,7 +2438,7 @@ relative 	al_Mustazhir, 	Shuhda,		al_Mustarshid,	end
 faction	hafsids, balanced smith
 ai_label	default 
 denari	8000
-denari_kings_purse	1500
+denari_kings_purse	2250
 settlement
 {
 	level large_town
@@ -2521,6 +2521,7 @@ unit		ME Spear Militia				exp 0 armour 0 weapon_lvl 0
 unit		Andalusi Crossbowmen				exp 0 armour 0 weapon_lvl 0
 unit		Desert Archers				exp 0 armour 0 weapon_lvl 0
 unit		Sea Ghazis				exp 0 armour 0 weapon_lvl 0
+unit		ME Spear Militia				exp 0 armour 0 weapon_lvl 0
 
 character	Abu_Zakariya, named character, male, heir, age 26, x 117, y 63 
 traits Factionheir 1 , LoyaltyStarter 1 , GoodCommander 2 , Energetic 1 , Intelligent 1 , ReligionStarter 1 
@@ -2529,6 +2530,7 @@ unit		ME Bodyguard				exp 1 armour 0 weapon_lvl 0
 unit		Berber Spearmen				exp 0 armour 0 weapon_lvl 0
 unit		Desert Archers				exp 0 armour 0 weapon_lvl 0
 unit		Zenata Horsemen				exp 0 armour 0 weapon_lvl 0
+unit		Berber Spearmen				exp 0 armour 0 weapon_lvl 0
 
 character	Abu_Ishaq, named character, male, age 21, x 134, y 53 
 traits LoyaltyStarter 1 , PublicFaith 2 , ReligionStarter 1 
@@ -2537,6 +2539,12 @@ unit		ME Bodyguard				exp 1 armour 0 weapon_lvl 0
 unit		ME Spear Militia				exp 0 armour 0 weapon_lvl 0
 unit		Desert Archers				exp 0 armour 0 weapon_lvl 0
 unit		ME Town Militia				exp 0 armour 0 weapon_lvl 0
+unit		Hintata Guard				exp 0 armour 0 weapon_lvl 0
+unit		Hintata Guard				exp 0 armour 0 weapon_lvl 0
+unit		Berber Spearmen				exp 0 armour 0 weapon_lvl 0
+unit		Berber Spearmen				exp 0 armour 0 weapon_lvl 0
+unit		Andalusi Crossbowmen				exp 0 armour 0 weapon_lvl 0
+unit		Desert Archers				exp 0 armour 0 weapon_lvl 0
 
 character	Muhammad ibn_Tafrajin, diplomat, male, age 30, x 133, y 63 
 traits GoodDiplomat 3 

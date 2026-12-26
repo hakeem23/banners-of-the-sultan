@@ -4,7 +4,7 @@ A mod for **Medieval II: Total War** that adds two playable factions, 15 new cit
 
 ![The faction menu with the Abbasids selected](docs/images/faction-menu-abbasids.jpg)
 
-**Contents:** [Factions](#new-factions) · [Cities and castles](#new-cities-and-castles) · [Units](#new-units) · [Buildings](#new-buildings) · [Other changes](#other-changes) · [Install](#install) · [Status](#status)
+**Contents:** [Factions](#new-factions) · [Cities and castles](#new-cities-and-castles) · [Units](#new-units) · [Buildings](#new-buildings) · [Difficulty](#rivals-and-difficulty) · [Other changes](#other-changes) · [Install](#install) · [Status](#status)
 
 ## At a glance
 
@@ -15,6 +15,7 @@ A mod for **Medieval II: Total War** that adds two playable factions, 15 new cit
 | **Units** | 12 unique units, six for each new faction |
 | **Buildings** | One unique building for each new faction, with two levels each |
 | **Reworked units** | The Moors' Christian Guards are now the Umayyad Guards, shared with the Hafsids |
+| **Rivals** | The Turks, Egypt and the Moors now go to war with the new factions, and Hard is harder |
 | **Everything else** | The original factions, map area and campaign length stay the same |
 
 ## New factions
@@ -130,6 +131,23 @@ Each new faction has one building that no other faction can build.
 
 The Nizamiyya also trains people. Generals who spend their turns in the city can become better administrators, young nobles of the dynasty are more likely to come of age with those skills, and the city can support more imams, who start with extra piety.
 
+## Rivals and difficulty
+
+If you play one of the new factions, your neighbours will not leave you alone:
+
+| You play | Rival | What happens | Medium | Hard | Very Hard |
+|---|---|---|---|---|---|
+| **Abbasids** | The Turks | Declare war, then march from Mosul on Baghdad | from turn 18 | from turn 16 | from turn 12 |
+| **Abbasids** | Egypt | Declares war | from turn 28 | from turn 24 | from turn 20 |
+| **Hafsids** | The Moors | Declare war; on Medium and Hard they also march from Algiers on Bejaia | from turn 22 | from turn 16 | from turn 20 |
+
+- The exact turn is random. After the declaration you have one turn before the army marches.
+- The Turks send one army on Medium, two on Hard and three on Very Hard.
+- An alliance prevents the war. Capturing Mosul or Algiers stops further armies from there.
+- Sicily may land near Qayrawan in the first turns on Very Hard. The Hafsid garrisons are strong enough to make it a fight.
+
+**Hard** is also tougher for every faction in this campaign: strong neighbours attack a human player sooner, and relations with you worsen faster.
+
 ## Other changes
 
 - New shields and symbols for both factions in the menus, on the map and on loading screens
@@ -153,6 +171,7 @@ To uninstall, delete `mods\banners_of_the_sultan` and `Banners of the Sultan.bat
 Tested on the Steam Definitive Edition, English version. This is an early release:
 
 - All 12 unique units have been tested in battle, but their balance is still a first estimate.
+- The rivals' wars were tested in automated campaigns of up to 39 turns on Medium, Hard and Very Hard. The Turks' third army and the Moors' army on Hard have not been seen in play yet.
 - Full-length campaigns, including the late-game Mongol and Timurid invasions, have had little testing.
 
 Bug reports are welcome under **Issues**. Please say which faction you played and what you were doing.
