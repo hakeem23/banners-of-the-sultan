@@ -138,8 +138,6 @@ To uninstall, delete `mods\banners_of_the_sultan` and `Banners of the Sultan.bat
 
 Tested on the Steam Definitive Edition, English version. This is an early release:
 
-- The unique units may not speak when selected.
-- Unit balance is a first estimate.
 - All 12 unique units have been tested in battle, but their balance is still a first estimate.
 - Full-length campaigns, including the late-game Mongol and Timurid invasions, have had little testing.
 
