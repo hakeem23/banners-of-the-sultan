@@ -1,4 +1,4 @@
-# Banners of the Caliphate
+# Banners of the Sultan
 
 A mod for **Medieval II: Total War** that adds two playable factions, 15 new cities and castles, and 12 unique units to the grand campaign. It runs on the original Steam game; no other mods are needed.
 
@@ -126,13 +126,13 @@ The Moors' **Christian Guard** and **Dismounted Christian Guard** have a new nam
 ## Install
 
 1. Download this repository (**Code > Download ZIP**) and unzip it.
-2. Copy the `mods` folder and `Banners of the Caliphate.bat` into your Medieval II Total War folder, next to `medieval2.exe`. In Steam: right-click the game > Manage > Browse local files.
-3. With Steam running, start `Banners of the Caliphate.bat`.
+2. Copy the `mods` folder and `Banners of the Sultan.bat` into your Medieval II Total War folder, next to `medieval2.exe`. In Steam: right-click the game > Manage > Browse local files.
+3. With Steam running, start `Banners of the Sultan.bat`.
 4. Start a **new** campaign and choose any faction.
 
 On the first run, the launcher copies some unmodified files from your own game into the mod folder. Your original game files are not changed.
 
-To uninstall, delete `mods\banners_of_the_caliphate` and `Banners of the Caliphate.bat`.
+To uninstall, delete `mods\banners_of_the_sultan` and `Banners of the Sultan.bat`.
 
 ## Status
 

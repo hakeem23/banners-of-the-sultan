@@ -1,7 +1,7 @@
 # created by the game or copied from the player's own install
-mods/banners_of_the_caliphate/saves/
-mods/banners_of_the_caliphate/preferences/
-mods/banners_of_the_caliphate/data/sounds/
-mods/banners_of_the_caliphate/logs/
+mods/banners_of_the_sultan/saves/
+mods/banners_of_the_sultan/preferences/
+mods/banners_of_the_sultan/data/sounds/
+mods/banners_of_the_sultan/logs/
 *.log.txt
 map.rwm

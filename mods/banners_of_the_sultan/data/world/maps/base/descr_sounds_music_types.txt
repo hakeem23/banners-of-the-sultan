@@ -76,7 +76,7 @@ music_type middle_eastern
 	regions Cordoba_Province Granada_Province Marrakesh_Province Algiers_Province Tunis_Province
 	regions Damascus_Province Timbuktu_Province Arguin_Province
 
-	; banners of the caliphate
+	; banners of the sultan
 	regions Tangier_Province Fes_Province Sijilmasa_Province Oran_Province Bejaia_Province Qayrawan_Province Barqa_Province Damietta_Province Aswan_Province Jaffa_Province Karak_Province Raqqa_Province Kufa_Province Basra_Province Medina_Province
 
 	; egypt
