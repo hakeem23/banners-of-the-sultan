@@ -4,6 +4,7 @@ mods/banners_of_the_sultan/preferences/
 mods/banners_of_the_sultan/data/sounds/*
 !mods/banners_of_the_sultan/data/sounds/events.dat
 !mods/banners_of_the_sultan/data/sounds/events.idx
+!mods/banners_of_the_sultan/data/sounds/Voice/
 mods/banners_of_the_sultan/logs/
 *.log.txt
 map.rwm

@@ -75,12 +75,6 @@
             <text>FactionIntroSubTitles.txt</text>
             <lookup>FactionIntroSubTitles_lookup.txt</lookup>
         </faction>
-        <faction name="abbasids">
-            <track>2</track>
-            <timing>fmv_timings/egyptian_intro_Subtitle_Timing.txt</timing>
-            <text>FactionIntroSubTitles.txt</text>
-            <lookup>FactionIntroSubTitles_lookup.txt</lookup>
-        </faction>
         <faction name="hungary">
             <track>3</track>
             <timing>fmv_timings/hungary_intro_Subtitle_Timing.txt</timing>
@@ -94,12 +88,6 @@
             <lookup>FactionIntroSubTitles_lookup.txt</lookup>
         </faction>
         <faction name="moors">
-            <track>5</track>
-            <timing>fmv_timings/moors_intro_Subtitle_Timing.txt</timing>
-            <text>FactionIntroSubTitles.txt</text>
-            <lookup>FactionIntroSubTitles_lookup.txt</lookup>
-        </faction>
-        <faction name="hafsids">
             <track>5</track>
             <timing>fmv_timings/moors_intro_Subtitle_Timing.txt</timing>
             <text>FactionIntroSubTitles.txt</text>
@@ -142,6 +130,25 @@
             <lookup>FactionIntroSubTitles_lookup.txt</lookup>
         </faction>
     </movie>
+
+    <movie name="faction/abbasids_intro.bik">
+        <faction name="abbasids">
+            <track>0</track>
+            <timing>fmv_timings/abbasids_intro_Subtitle_Timing.txt</timing>
+            <text>BannersIntroSubTitles.txt</text>
+            <lookup>BannersIntroSubTitles_lookup.txt</lookup>
+        </faction>
+    </movie>
+
+    <movie name="faction/hafsids_intro.bik">
+        <faction name="hafsids">
+            <track>0</track>
+            <timing>fmv_timings/hafsids_intro_Subtitle_Timing.txt</timing>
+            <text>BannersIntroSubTitles.txt</text>
+            <lookup>BannersIntroSubTitles_lookup.txt</lookup>
+        </faction>
+    </movie>
+
 
     <movie name="faction/england_win.bik">
         <faction name="england">

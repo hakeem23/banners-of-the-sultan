@@ -4,7 +4,7 @@ A mod for **Medieval II: Total War** that adds two playable factions, 15 new cit
 
 ![The faction menu with the Abbasids selected](docs/images/faction-menu-abbasids.jpg)
 
-**Contents:** [Factions](#new-factions) · [Cities and castles](#new-cities-and-castles) · [Units](#new-units) · [Buildings](#new-buildings) · [Difficulty](#rivals-and-difficulty) · [Other changes](#other-changes) · [Install](#install) · [Status](#status)
+**Contents:** [Factions](#new-factions) · [Cities and castles](#new-cities-and-castles) · [Units](#new-units) · [Buildings](#new-buildings) · [Videos and guides](#intro-videos-and-starting-guides) · [Difficulty](#rivals-and-difficulty) · [Other changes](#other-changes) · [Install](#install) · [Status](#status)
 
 ## At a glance
 
@@ -14,6 +14,7 @@ A mod for **Medieval II: Total War** that adds two playable factions, 15 new cit
 | **Map** | 15 new settlements, each with its own province: 8 cities and 7 castles |
 | **Units** | 12 unique units, six for each new faction |
 | **Buildings** | One unique building for each new faction, with two levels each |
+| **Intro videos and guides** | Each new faction has its own intro video and a spoken starting guide |
 | **Reworked units** | The Moors' Christian Guards are now the Umayyad Guards, shared with the Hafsids |
 | **Rivals** | The Turks, Egypt and the Moors now go to war with the new factions, and Hard is harder |
 | **Everything else** | The original factions, map area and campaign length stay the same |
@@ -131,6 +132,14 @@ Each new faction has one building that no other faction can build.
 
 The Nizamiyya also trains people. Generals who spend their turns in the city can become better administrators, young nobles of the dynasty are more likely to come of age with those skills, and the city can support more imams, who start with extra piety.
 
+## Intro videos and starting guides
+
+![Stills from the Abbasid and Hafsid intro videos](docs/images/intro-videos.jpg)
+
+Each new faction opens its campaign with its own narrated video, with subtitles. After it, the advisor gives a short spoken guide: who threatens you, where to expand first and what to build.
+
+The guide only appears if advice is switched on. Set the advice level to **Get Me Started** in the game's options before you start the campaign.
+
 ## Rivals and difficulty
 
 If you play one of the new factions, your neighbours will not leave you alone:
@@ -158,13 +167,15 @@ If you play one of the new factions, your neighbours will not leave you alone:
 ## Install
 
 1. Download this repository (**Code > Download ZIP**) and unzip it.
-2. Copy the `mods` folder and `Banners of the Sultan.bat` into your Medieval II Total War folder, next to `medieval2.exe`. In Steam: right-click the game > Manage > Browse local files.
-3. With Steam running, start `Banners of the Sultan.bat`.
+2. Copy the `mods` folder and `Banners of the Sultan.exe` into your Medieval II Total War folder, next to `medieval2.exe`. In Steam: right-click the game > Manage > Browse local files.
+3. With Steam running, start `Banners of the Sultan.exe`.
 4. Start a **new** campaign and choose any faction.
 
 On the first run, the launcher copies some unmodified files from your own game into the mod folder. Your original game files are not changed.
 
-To uninstall, delete `mods\banners_of_the_sultan` and `Banners of the Sultan.bat`.
+The launcher is not digitally signed, so Windows may show "Windows protected your PC" the first time. Choose **More info > Run anyway**, or use `Banners of the Sultan.bat` instead: it does the same job and you can read it in Notepad. The launcher's source code is in the `launcher` folder.
+
+To uninstall, delete `mods\banners_of_the_sultan` and the `Banners of the Sultan` launcher.
 
 ## Status
 
@@ -173,9 +184,12 @@ Tested on the Steam Definitive Edition, English version. This is an early releas
 - All 12 unique units have been tested in battle, but their balance is still a first estimate.
 - The rivals' wars were tested in automated campaigns of up to 39 turns on Medium, Hard and Very Hard. The Turks' third army and the Moors' army on Hard have not been seen in play yet.
 - Full-length campaigns, including the late-game Mongol and Timurid invasions, have had little testing.
+- The campaign win and lose videos of the two new factions still use speech recorded for Egypt and the Moors.
 
 Bug reports are welcome under **Issues**. Please say which faction you played and what you were doing.
 
 ## Credits
 
 Medieval II: Total War and its original artwork belong to The Creative Assembly and SEGA. This is an unofficial, free fan mod, not affiliated with or endorsed by them. You need your own copy of the game. The mod includes edited versions of game files and artwork.
+
+The narration of the intro videos and starting guides was made with [Piper](https://github.com/OHF-Voice/piper1-gpl) and its `en_GB-northern_english_male-medium` voice, which is trained on the [OpenSLR 83](http://www.openslr.org/83/) recordings ([CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)). The music in the intro videos was made for this mod.

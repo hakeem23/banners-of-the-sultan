@@ -3540,6 +3540,319 @@ campaign_wait 0.1
 		        
         ; keep script unfinised until last monitor termination
 	
+
+	;;;;;;;;;;;;;;;;;;;;;;;;
+	; -- Abbasids --
+	;;;;;;;;;;;;;;;;;;;;;;;;
+
+	monitor_conditions I_TurnNumber = 0
+		and I_LocalFaction abbasids
+		and I_AdvisorVerbosityLevel > 0
+		and I_CampaignNumTimePlay < 9999
+
+		suspend_unscripted_advice true
+		inhibit_camera_input true
+		hide_ui
+		disable_movie_view
+		disable_save
+
+		advance_advice_thread Abbasids_Initial_Advice_Thread
+		campaign_wait 0.1
+		snap_strat_camera 289, 68
+		zoom_strat_camera 1.0
+		while not I_AdvisorSpeechPlaying
+			and I_AdvisorVisible
+		end_while
+
+		if I_AdvisorSpeechPlaying and I_AdvisorVisible
+			campaign_wait 1.0
+		end_if
+		if I_AdvisorSpeechPlaying and I_AdvisorVisible
+			campaign_wait 1.0
+		end_if
+		if I_AdvisorSpeechPlaying and I_AdvisorVisible
+			campaign_wait 1.0
+		end_if
+		if I_AdvisorSpeechPlaying and I_AdvisorVisible
+			campaign_wait 1.0
+		end_if
+		if I_AdvisorSpeechPlaying and I_AdvisorVisible
+			campaign_wait 1.0
+		end_if
+		if I_AdvisorSpeechPlaying and I_AdvisorVisible
+			campaign_wait 1.0
+		end_if
+		if I_AdvisorSpeechPlaying and I_AdvisorVisible
+			move_strat_camera 276, 75
+			settlement_flash_start Raqqa
+		end_if
+		if I_AdvisorSpeechPlaying and I_AdvisorVisible
+			campaign_wait 1.0
+		end_if
+		if I_AdvisorSpeechPlaying and I_AdvisorVisible
+			campaign_wait 1.0
+		end_if
+		if I_AdvisorSpeechPlaying and I_AdvisorVisible
+			campaign_wait 1.0
+		end_if
+		if I_AdvisorSpeechPlaying and I_AdvisorVisible
+			campaign_wait 1.0
+		end_if
+		if I_AdvisorSpeechPlaying and I_AdvisorVisible
+			campaign_wait 0.7
+		end_if
+		settlement_flash_stop Raqqa
+		if I_AdvisorSpeechPlaying and I_AdvisorVisible
+			move_strat_camera 281, 77
+			settlement_flash_start Mosul
+			settlement_flash_start Baghdad
+		end_if
+		if I_AdvisorSpeechPlaying and I_AdvisorVisible
+			campaign_wait 1.0
+		end_if
+		if I_AdvisorSpeechPlaying and I_AdvisorVisible
+			campaign_wait 1.0
+		end_if
+		if I_AdvisorSpeechPlaying and I_AdvisorVisible
+			campaign_wait 1.0
+		end_if
+		if I_AdvisorSpeechPlaying and I_AdvisorVisible
+			campaign_wait 1.0
+		end_if
+		if I_AdvisorSpeechPlaying and I_AdvisorVisible
+			campaign_wait 1.0
+		end_if
+		if I_AdvisorSpeechPlaying and I_AdvisorVisible
+			campaign_wait 1.0
+		end_if
+		settlement_flash_stop Mosul
+		settlement_flash_stop Baghdad
+		if I_AdvisorSpeechPlaying and I_AdvisorVisible
+			move_strat_camera 257, 60
+			settlement_flash_start Jerusalem
+			settlement_flash_start Damascus
+			settlement_flash_start Aleppo
+		end_if
+		if I_AdvisorSpeechPlaying and I_AdvisorVisible
+			campaign_wait 1.0
+		end_if
+		if I_AdvisorSpeechPlaying and I_AdvisorVisible
+			campaign_wait 1.0
+		end_if
+		if I_AdvisorSpeechPlaying and I_AdvisorVisible
+			campaign_wait 1.0
+		end_if
+		if I_AdvisorSpeechPlaying and I_AdvisorVisible
+			campaign_wait 1.0
+		end_if
+		if I_AdvisorSpeechPlaying and I_AdvisorVisible
+			campaign_wait 0.1
+		end_if
+		settlement_flash_stop Jerusalem
+		settlement_flash_stop Damascus
+		settlement_flash_stop Aleppo
+		if I_AdvisorSpeechPlaying and I_AdvisorVisible
+			move_strat_camera 269, 30
+			settlement_flash_start Medina
+		end_if
+		if I_AdvisorSpeechPlaying and I_AdvisorVisible
+			campaign_wait 1.0
+		end_if
+		if I_AdvisorSpeechPlaying and I_AdvisorVisible
+			campaign_wait 0.8
+		end_if
+		settlement_flash_stop Medina
+		if I_AdvisorSpeechPlaying and I_AdvisorVisible
+			move_strat_camera 289, 68
+			settlement_flash_start Baghdad
+		end_if
+
+		while I_AdvisorSpeechPlaying
+			and I_AdvisorVisible
+		end_while
+
+		settlement_flash_stop Baghdad
+		move_strat_camera 289, 68
+		campaign_wait 0.25
+		zoom_strat_camera 0.5
+
+		suspend_unscripted_advice false
+		inhibit_camera_input false
+		show_ui
+		enable_save
+
+		terminate_monitor
+	end_monitor
+
+
+	;;;;;;;;;;;;;;;;;;;;;;;;
+	; -- Hafsids --
+	;;;;;;;;;;;;;;;;;;;;;;;;
+
+	monitor_conditions I_TurnNumber = 0
+		and I_LocalFaction hafsids
+		and I_AdvisorVerbosityLevel > 0
+		and I_CampaignNumTimePlay < 9999
+
+		suspend_unscripted_advice true
+		inhibit_camera_input true
+		hide_ui
+		disable_movie_view
+		disable_save
+
+		advance_advice_thread Hafsids_Initial_Advice_Thread
+		campaign_wait 0.1
+		snap_strat_camera 133, 60
+		zoom_strat_camera 1.0
+		while not I_AdvisorSpeechPlaying
+			and I_AdvisorVisible
+		end_while
+
+		if I_AdvisorSpeechPlaying and I_AdvisorVisible
+			campaign_wait 1.0
+		end_if
+		if I_AdvisorSpeechPlaying and I_AdvisorVisible
+			campaign_wait 1.0
+		end_if
+		if I_AdvisorSpeechPlaying and I_AdvisorVisible
+			campaign_wait 1.0
+		end_if
+		if I_AdvisorSpeechPlaying and I_AdvisorVisible
+			campaign_wait 1.0
+		end_if
+		if I_AdvisorSpeechPlaying and I_AdvisorVisible
+			campaign_wait 1.0
+		end_if
+		if I_AdvisorSpeechPlaying and I_AdvisorVisible
+			campaign_wait 0.4
+		end_if
+		if I_AdvisorSpeechPlaying and I_AdvisorVisible
+			move_strat_camera 140, 66
+			settlement_flash_start Tunis
+			settlement_flash_start Palermo
+		end_if
+		if I_AdvisorSpeechPlaying and I_AdvisorVisible
+			campaign_wait 1.0
+		end_if
+		if I_AdvisorSpeechPlaying and I_AdvisorVisible
+			campaign_wait 1.0
+		end_if
+		if I_AdvisorSpeechPlaying and I_AdvisorVisible
+			campaign_wait 1.0
+		end_if
+		if I_AdvisorSpeechPlaying and I_AdvisorVisible
+			campaign_wait 1.0
+		end_if
+		if I_AdvisorSpeechPlaying and I_AdvisorVisible
+			campaign_wait 1.0
+		end_if
+		if I_AdvisorSpeechPlaying and I_AdvisorVisible
+			campaign_wait 1.0
+		end_if
+		if I_AdvisorSpeechPlaying and I_AdvisorVisible
+			campaign_wait 0.4
+		end_if
+		settlement_flash_stop Tunis
+		settlement_flash_stop Palermo
+		if I_AdvisorSpeechPlaying and I_AdvisorVisible
+			move_strat_camera 146, 46
+			settlement_flash_start Tripoli
+		end_if
+		if I_AdvisorSpeechPlaying and I_AdvisorVisible
+			campaign_wait 1.0
+		end_if
+		if I_AdvisorSpeechPlaying and I_AdvisorVisible
+			campaign_wait 1.0
+		end_if
+		if I_AdvisorSpeechPlaying and I_AdvisorVisible
+			campaign_wait 1.0
+		end_if
+		if I_AdvisorSpeechPlaying and I_AdvisorVisible
+			campaign_wait 0.1
+		end_if
+		settlement_flash_stop Tripoli
+		if I_AdvisorSpeechPlaying and I_AdvisorVisible
+			move_strat_camera 92, 62
+			settlement_flash_start Oran
+		end_if
+		if I_AdvisorSpeechPlaying and I_AdvisorVisible
+			campaign_wait 1.0
+		end_if
+		if I_AdvisorSpeechPlaying and I_AdvisorVisible
+			campaign_wait 0.1
+		end_if
+		settlement_flash_stop Oran
+		if I_AdvisorSpeechPlaying and I_AdvisorVisible
+			move_strat_camera 103, 65
+			settlement_flash_start Algiers
+		end_if
+		if I_AdvisorSpeechPlaying and I_AdvisorVisible
+			campaign_wait 1.0
+		end_if
+		if I_AdvisorSpeechPlaying and I_AdvisorVisible
+			campaign_wait 1.0
+		end_if
+		if I_AdvisorSpeechPlaying and I_AdvisorVisible
+			campaign_wait 1.0
+		end_if
+		if I_AdvisorSpeechPlaying and I_AdvisorVisible
+			campaign_wait 1.0
+		end_if
+		if I_AdvisorSpeechPlaying and I_AdvisorVisible
+			campaign_wait 0.7
+		end_if
+		settlement_flash_stop Algiers
+		if I_AdvisorSpeechPlaying and I_AdvisorVisible
+			move_strat_camera 133, 62
+			settlement_flash_start Tunis
+		end_if
+		if I_AdvisorSpeechPlaying and I_AdvisorVisible
+			campaign_wait 1.0
+		end_if
+		if I_AdvisorSpeechPlaying and I_AdvisorVisible
+			campaign_wait 1.0
+		end_if
+		if I_AdvisorSpeechPlaying and I_AdvisorVisible
+			campaign_wait 1.0
+		end_if
+		if I_AdvisorSpeechPlaying and I_AdvisorVisible
+			campaign_wait 0.8
+		end_if
+		settlement_flash_stop Tunis
+		if I_AdvisorSpeechPlaying and I_AdvisorVisible
+			move_strat_camera 140, 74
+			settlement_flash_start Cagliari
+			settlement_flash_start Palermo
+		end_if
+		if I_AdvisorSpeechPlaying and I_AdvisorVisible
+			campaign_wait 1.0
+		end_if
+		if I_AdvisorSpeechPlaying and I_AdvisorVisible
+			campaign_wait 0.4
+		end_if
+		settlement_flash_stop Cagliari
+		settlement_flash_stop Palermo
+		if I_AdvisorSpeechPlaying and I_AdvisorVisible
+			move_strat_camera 133, 60
+		end_if
+
+		while I_AdvisorSpeechPlaying
+			and I_AdvisorVisible
+		end_while
+
+		move_strat_camera 133, 60
+		campaign_wait 0.25
+		zoom_strat_camera 0.5
+
+		suspend_unscripted_advice false
+		inhibit_camera_input false
+		show_ui
+		enable_save
+
+		terminate_monitor
+	end_monitor
+
+
 	;-- Banners of the Sultan: rivals of the Abbasids and Hafsids --
 	; the computer's Turks and Egypt get a war chest and open a war on an Abbasid player,
 	; the Moors on a Hafsid player. An alliance holds them back.
